@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #ff1b1b, #ffbb00);
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+}
+.game-box {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+        }
+.w {
+            color: rgb(0, 0, 0);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(-50px);
+            animation: appear 2s forwards;
+            margin-bottom: 20px;
+        }
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+.text {
+    text-align: center;
+}
+
+.h {
+    display: none;
+
+}
+
+.visible {
+    display: block;
+    
+}
